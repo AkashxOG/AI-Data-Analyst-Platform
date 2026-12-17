@@ -1,0 +1,35 @@
+# --- UI ---
+streamlit>=1.40
+plotly>=5.24
+
+# --- Data ---
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+xlrd>=2.0
+tabulate>=0.9
+
+# --- AI / LangChain (v1 APIs) ---
+langchain>=1.0
+langchain-core>=1.0
+langchain-google-genai>=3.0
+langchain-anthropic>=1.9
+anthropic>=2.22
+# (FAISS is wrapped directly in bi_copilot/rag.py; langchain-community is being sunset)
+langchain-text-splitters>=1.0
+langgraph>=1.0
+pydantic>=2.7
+python-dotenv>=1.0
+
+# --- RAG ---
+faiss-cpu>=1.8
+
+# --- Machine learning ---
+scikit-learn>=1.5
+
+# --- Reports ---
+fpdf2>=2.8
+matplotlib>=3.9
+
+# --- Testing ---
+pytest>=8.3
